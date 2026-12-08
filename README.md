@@ -16,6 +16,8 @@ The site and the page you're opening stay visible. The folders in between (`coin
 
 **[release/TwoPort.apk](release/TwoPort.apk)** (165 KB, Android 7.0 and newer, signed)
 
+Project report (PDF): **[docs/TwoPort-Project-Report.pdf](docs/TwoPort-Project-Report.pdf)**
+
 Copy it to a phone, tap it, and allow installs from that app when Android asks. Play Protect may warn because the app isn't from the Play Store; choose *Install anyway*.
 
 SHA-256: `6b4a13a09f09f7223caecbcdd1c129d9d2a2d3276ee74f8374be0a9ab6d92802`
