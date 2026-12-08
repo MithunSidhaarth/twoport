@@ -1,0 +1,12 @@
+# signing keys never go in the repo
+*.jks
+*.keystore
+# build output
+android/build/
+android/assets/
+build/
+*.dex
+*.class
+app.jar
+unsigned.apk
+tools/
