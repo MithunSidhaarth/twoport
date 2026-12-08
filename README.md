@@ -70,6 +70,6 @@ Light paper background, printing-ink text, a security-tint blue for sealed parts
 
 Tested in headless Chrome at phone and desktop sizes. The Java code compiles against the Android API and the APK is verified (structure, zipalign, v2 and v3 signatures). Not yet run on a physical phone.
 
-The earlier React + Capacitor version is kept at tag [`v0-react-capacitor`](../../tree/v0-react-capacitor).
+The earlier React + Capacitor version is kept at tag [`v1.0.0`](../../tree/v1.0.0).
 
 Built with AI assistance.
